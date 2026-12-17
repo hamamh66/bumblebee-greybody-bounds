@@ -1,0 +1,9 @@
+{
+ "title": "Partial-wave sums and greybody bounds for a bumblebee black hole",
+ "upload_type":"software",
+ "description":"Python notebook, verification script and reference results for a four-sector thermal mode comparison and an independent reconstruction of the tensor evaporation scan in Heidari and Araújo Filho (10.1016/j.jheap.2026.100780). The comparison concerns analytic transmission functions. Exact radiated powers are not inferred.",
+ "creators":[{"name":"Hamam, Habib","orcid":"0000-0002-5320-1012","affiliation":"Université de Moncton"}],
+ "license":"MIT",
+ "keywords":["Hawking radiation","greybody factors","partial waves","black hole evaporation"],
+ "version":"1.0.0"
+}
